@@ -24,6 +24,9 @@ include {
     merge_consensus;
     } from './modules/alignment'
 include {
+    estimate_cnv_tf;
+    } from './modules/cna'
+include {
     report_live;
     FinalizeReport
     } from './modules/report'
@@ -72,6 +75,9 @@ workflow {
 
     merge_consensus(grouped_consensus_bam)
     dedup_metrics = merge_consensus.out.dedup_metrics
+
+    estimate_cnv_tf(merge_consensus.out.dedup_bam)
+    // cnv_metrics = estimate_cnv_tf.out.metrics
 
     // Final report
     FinalizeReport(
