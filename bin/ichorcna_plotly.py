@@ -1,14 +1,14 @@
+#!/usr/bin/env python
 """Plot the CNV plot from the CNV analysis done by IchorCNA using plotly
 """
 
-from pathlib import Path
 import argparse
+from pathlib import Path
 from typing import Optional, Tuple
 
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
-
 
 CNV_COLORS = {
     "HOMD": "#00FF00",

@@ -1,6 +1,0 @@
-task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
-1	29/843d5b	18962	IndexReference (1)	COMPLETED	0	2026-12-03 15:22:59.972	1m 8s	1m 6s	20.2%	6.6 MB	25.7 MB	2.9 GB	7.9 KB
-2	e7/d01a2e	18988	ingress:SplitFastq (1)	COMPLETED	0	2026-12-03 15:23:00.073	1m 26s	1m 24s	78.4%	721.8 MB	1.9 GB	1.1 GB	1 GB
-6	f6/841f12	22419	make_consensus:Minimap2Align (4)	COMPLETED	0	2026-12-03 15:24:26.525	11m 34s	11m 32s	384.9%	18.4 GB	22.8 GB	3 GB	2.1 GB
-4	29/eef3ac	22411	make_consensus:Minimap2Align (2)	COMPLETED	0	2026-12-03 15:24:26.520	11m 40s	11m 39s	385.1%	18.4 GB	22.8 GB	3 GB	2.1 GB
-3	74/e98ee2	22428	make_consensus:Minimap2Align (1)	COMPLETED	0	2026-12-03 15:24:26.530	11m 43s	11m 42s	385.2%	18.4 GB	22.8 GB	3 GB	2.2 GB
